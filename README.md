@@ -14,7 +14,7 @@ This project detects whether a news article is **Real** or **Fake** using a mach
 1. **Clone this repository:**
 ```bash
 git clone https://github.com/pavanimocharla/Naman-Digital-Internship.git
-cd fake-news-detector
+cd Naman-Digital-Internship
 
 2.Create and activate a virtual environment:
 python -m venv .venv
